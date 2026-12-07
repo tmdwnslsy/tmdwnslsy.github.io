@@ -369,13 +369,6 @@ a { color: inherit; }
 
 .dl svg { width: 18px; height: 18px; }
 
-.dl--soon {
-  background: #F1E7DA;
-  color: var(--ink-3);
-  font-weight: 600;
-  cursor: default;
-}
-
 .empty {
   margin: 26px 0 0;
   padding: 34px 0;
